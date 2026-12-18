@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مجالس التفسير</title>
+<meta name="theme-color" content="#F8FAFC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="top glass">
+  <a class="ibtn" href="#/" aria-label="الرئيسية">⌂</a>
+  <div class="ttl"><b id="ttl">مجالس التفسير</b><small id="sub">على منهج أهل السنة والجماعة</small></div>
+  <button class="ibtn" id="menu" aria-label="الفهرس والإعدادات">☰</button>
+  <div class="prog"><span id="prog"></span></div>
+</header>
+
+<main class="col" id="app"></main>
+
+<nav class="dock glass" id="dock" aria-label="الطبقات" hidden>
+  <a data-layer-link="analysis" href="#">التحليل</a>
+  <a data-layer-link="majlis" href="#">المجلس</a>
+  <a data-layer-link="dialogue" href="#">بيني وبين القرآن</a>
+  <a data-layer-link="governance" href="#">الحوكمة</a>
+</nav>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet glass" id="sheet" aria-label="الفهرس" hidden>
+  <div class="row">
+    <span>حجم الخط</span>
+    <span><button class="ibtn" data-font="-1">أ−</button><button class="ibtn" data-font="1">أ+</button></span>
+  </div>
+  <div class="row"><span>نهار وليل</span><button class="ibtn" id="theme">◐</button></div>
+  <h4>في هذه الصفحة</h4>
+  <ol id="toc"></ol>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
