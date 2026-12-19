@@ -16,6 +16,10 @@
 <header class="top glass">
   <a class="ibtn" href="#/" aria-label="الرئيسية">⌂</a>
   <div class="ttl"><b id="ttl">مجالس التفسير</b><small id="sub">على منهج أهل السنة والجماعة</small></div>
+  <div class="voice" id="voice" role="group" aria-label="أسلوب الشرح" hidden>
+    <button data-voice="fusha">فصحى</button><button data-voice="masri">مصري</button>
+  </div>
+  <button class="ibtn" data-print="page" aria-label="طباعة">🖨</button>
   <button class="ibtn" id="menu" aria-label="الفهرس والإعدادات">☰</button>
   <div class="prog"><span id="prog"></span></div>
 </header>
@@ -26,6 +30,7 @@
   <a data-layer-link="analysis" href="#">التحليل</a>
   <a data-layer-link="majlis" href="#">المجلس</a>
   <a data-layer-link="dialogue" href="#">بيني وبين القرآن</a>
+  <a data-layer-link="kids" href="#">للطفل</a>
   <a data-layer-link="governance" href="#">الحوكمة</a>
 </nav>
 
@@ -35,6 +40,7 @@
     <span>حجم الخط</span>
     <span><button class="ibtn" data-font="-1">أ−</button><button class="ibtn" data-font="1">أ+</button></span>
   </div>
+  <div class="row"><span>طباعة</span><span><button class="ibtn" data-print="page" title="اطبع الصفحة دي">🖨</button><button class="ibtn" data-print="all" title="اطبع المجلس كله">🖨 الكل</button></span></div>
   <div class="row"><span>نهار وليل</span><button class="ibtn" id="theme">◐</button></div>
   <h4>في هذه الصفحة</h4>
   <ol id="toc"></ol>

@@ -1,6 +1,7 @@
 (() => {
   const $ = s => document.querySelector(s);
-  const LAYERS = [["analysis", "التحليل المرئي"], ["majlis", "المجلس"], ["dialogue", "بيني وبين القرآن"], ["governance", "الحوكمة"]];
+  const LAYERS = [["analysis", "التحليل المرئي"], ["majlis", "المجلس"], ["dialogue", "بيني وبين القرآن"], ["kids", "للطفل"], ["governance", "الحوكمة"]];
+  const VOICED = ["analysis", "majlis", "dialogue"];
   const TAGS = {quran: "قرآن", sunnah: "سنة وسلف", lugha: "لغة", tadabbur: "تدبّر", ilm: "علم"};
   const AR = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -23,6 +24,8 @@
     const dark = document.documentElement.dataset.theme === "dark" ||
       (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.dataset.theme = dark ? "light" : "dark"; store.set("theme", dark ? "light" : "dark") };
+  let voice = store.get("voice", "fusha");
+  document.querySelectorAll("[data-voice]").forEach(b => b.onclick = () => { voice = b.dataset.voice; store.set("voice", voice); route() });
   const sheet = open => { $("#sheet").hidden = $("#scrim").hidden = !open };
   $("#menu").onclick = () => sheet(true);
   $("#scrim").onclick = () => sheet(false);
@@ -54,6 +57,15 @@
       return (L.sections || []).map((s, i) => `<h2 id="s${i + 1}">${esc(s.title)}</h2>` + (s.turns || []).map(t =>
         `<figure class="voice ${t.speaker === "quran" ? "quran" : "reader"}">${t.speaker === "quran" ? rich(t.text) : paras(t.text)}${t.caption ? `<figcaption>${esc(t.caption)}</figcaption>` : ""}</figure>`).join("")).join("");
     },
+    kids(L, id) {
+      return `<div class="kids">${(L.panels || []).map((p, i) => `<section class="panel" id="k${i + 1}">` +
+        (p.image ? `<img src="data/${esc(id)}/${esc(p.image)}" alt="" loading="lazy">` : "") +
+        (p.title ? `<h2>${esc(p.title)}</h2>` : "") +
+        `<p class="ayah">${rich(p.verse)}</p>` +
+        (p.word ? `<span class="word">📖 ${esc(p.word)}</span>` : "") + String(p.text || "").split("\n").filter(l => l.trim()).map(l => `<p class="kline">${rich(l)}</p>`).join("") +
+        (p.question ? `<p class="ask">💭 ${rich(p.question)}</p>` : "") +
+        (p.action ? `<p class="do">🌱 ${rich(p.action)}</p>` : "") + `</section>`).join("")}</div>`;
+    },
     governance(L) {
       const rows = (L.verification || []).map(v => `<tr><td>${rich(v.claim || v.text)}</td><td>${esc(v.source || "")}</td><td>${esc(v.grade || "")}</td><td class="${v.status === "verified" ? "ok" : "warn"}">${v.status === "verified" ? (v.url ? `<a href="${esc(v.url)}" target="_blank" rel="noopener">✓ تحقّق</a>` : "✓") : "يحتاج مراجعة"}</td></tr>`).join("");
       return `<h2 id="g1">سجل التحقق</h2>${rows ? `<table><tr><th>الشاهد</th><th>المصدر</th><th>الدرجة</th><th>الحالة</th></tr>${rows}</table>` : "<p>لا أحاديث في هذا المجلس.</p>"}` +
@@ -65,7 +77,7 @@
   async function home() {
     const [idx, prog] = await Promise.all([get("index.json"), get("progress.json")]);
     $("#ttl").textContent = "مجالس التفسير"; $("#sub").textContent = "على منهج أهل السنة والجماعة";
-    $("#dock").hidden = true; $("#toc").innerHTML = "";
+    $("#dock").hidden = true; $("#voice").hidden = true; $("#toc").innerHTML = "";
     const last = store.get("last", null);
     let h = `<section class="hero glass"><h1>مجالس التفسير</h1><p>كأنك في مجلس، والقرآن يحدّثك</p>`;
     if (last) h += `<a class="next" href="${esc(last.hash)}">↩︎ تابع من حيث وقفت: <b>${esc(last.title)}</b></a>`;
@@ -84,10 +96,13 @@
   async function read(id, layer) {
     const [m, idx] = await Promise.all([get(id + ".json"), get("index.json")]);
     if (!m) return home();
-    const L = (m.layers || {})[layer] || {};
-    const name = LAYERS.find(l => l[0] === layer)?.[1] || layer;
+    const masri = voice === "masri" && VOICED.includes(layer) && m.voices?.masri?.[layer];
+    const L = (masri ? m.voices.masri[layer] : (m.layers || {})[layer]) || {};
+    const name = (LAYERS.find(l => l[0] === layer)?.[1] || layer) + (masri ? " · مصري" : "");
+    $("#voice").hidden = !VOICED.includes(layer);
+    document.querySelectorAll("[data-voice]").forEach(b => b.classList.toggle("on", b.dataset.voice === (masri ? "masri" : "fusha")));
     $("#ttl").textContent = m.title || ""; $("#sub").textContent = `سورة ${m.surah_name || ""} · ${name}`;
-    const body = L.html ?? (R[layer] ? R[layer](L) : "");
+    const body = L.html ?? (R[layer] ? R[layer](L, id) : "");
     const i = (idx || []).findIndex(e => e.id === id);
     const prev = idx?.[i - 1], next = idx?.[i + 1];
     $("#app").innerHTML = `<div class="head"><div class="kicker">${esc(name)}</div><h1>${esc(m.title || "")}</h1><p>سورة ${esc(m.surah_name || "")} · ${m.from === m.to ? "آية " + AR(m.from) : "الآيات " + AR(m.from) + "–" + AR(m.to)}</p></div>` +
@@ -101,6 +116,24 @@
       `<li class="${h.tagName === "H3" ? "l3" : ""}"><a href="#/${id}/${layer}/${h.id}">${h.textContent}</a></li>`).join("");
     store.set("last", {hash: `#/${id}/${layer}`, title: `${m.title} · ${name}`});
   }
+
+  async function printAll() {
+    const [, id] = location.hash.split("/");
+    const m = id && await get(decodeURIComponent(id) + ".json");
+    if (!m) return print();
+    const mid = decodeURIComponent(id);
+    const html = LAYERS.map(([k, name]) => {
+      const masri = voice === "masri" && VOICED.includes(k) && m.voices?.masri?.[k];
+      const L = (masri ? m.voices.masri[k] : (m.layers || {})[k]) || {};
+      return `<section class="print-layer"><div class="head"><div class="kicker">${esc(name)}</div><h1>${esc(m.title || "")}</h1></div>${L.html ?? (R[k] ? R[k](L, mid) : "")}</section>`;
+    }).join("");
+    const keep = $("#app").innerHTML;
+    $("#app").innerHTML = `<article class="glass">${html}</article>`;
+    await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r })));
+    print();
+    $("#app").innerHTML = keep;
+  }
+  document.querySelectorAll("[data-print]").forEach(b => b.onclick = () => { sheet(false); b.dataset.print === "all" ? printAll() : print() });
 
   async function route() {
     const [, id, layer, anchor] = location.hash.split("/");
