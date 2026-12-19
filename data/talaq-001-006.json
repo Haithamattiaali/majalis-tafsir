@@ -623,55 +623,217 @@
      "ayat": [
       1
      ],
-     "title": "مازن والزعل الكبير",
-     "verse": "﴿لا تدري لعل الله يحدث بعد ذلك أمرا﴾",
-     "word": "يُحدث أمرًا: ربنا يغيّر الحال، والقلوب ترجع لبعض.",
-     "text": "مازن زعل قوي من صاحبه كريم.\nكريم كسر العربية الحمرا بتاعته.\nمازن قال: مش هكلّمه تاني خالص!\nجدو قعد جنبه على الكنبة.\nجدو قال: استنى يا حبيبي، ماتقررش وإنت زعلان.\nالآية دي ربنا كلّم فيها الكبار.\nونتعلّم منها: مانستعجلش وإحنا زعلانين.\nالقلوب بتتغير، والزعل بيروح.\nتاني يوم، كريم جه ومعاه غرا.\nصلّحوا العربية سوا وضحكوا.",
-     "question": "لو زعلت من حد بتحبه، تستنى شوية ولا تقرر على طول؟",
-     "action": "النهارده، لو زعلت، خد نفس عميق وعدّ لحد عشرة قبل ما تتكلم.",
-     "image": "img/p1.png",
-     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle morning light, modern Egyptian home, ordinary family, full expressive faces clearly visible, modest clothing, no text in the image, square format. A seven-year-old Egyptian boy sits on a sofa with crossed arms and an upset face, a small broken red toy car on his lap; his kind grandfather with a white mustache and warm smile sits beside him, gently resting a hand on his shoulder. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+     "meaning": "الخطاب للنبي ﷺ أولًا تشريفًا، والأمة تبع له",
+     "title": "الكلام لينا كلنا",
+     "verse": "﴿يا أيها النبي إذا طلقتم النساء﴾",
+     "text": "جدو مسك المصحف وقرأ مع مازن سورة الطلاق.\nأول الآية ربنا نادى النبي ﷺ.\nوبعدها قال: إذا طلقتم، يعني كل المسلمين.\nجدو قال: ربنا بدأ بالنبي ﷺ علشان يكرّمه.\nوالكلام بعد كده لينا كلنا.",
+     "image": "img/k01.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. Mazen's grandfather (white hair, white mustache, light blue shirt) sits on a sofa holding a closed book with a plain green cover on his lap, gently gesturing toward the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans), who sits close beside him listening with curious eyes. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "full": "﴿يا أيها النبي إذا طلقتم النساء فطلقوهن لعدتهن وأحصوا العدة ۖ واتقوا الله ربكم ۖ لا تخرجوهن من بيوتهن ولا يخرجن إلا أن يأتين بفاحشة مبينة ۚ وتلك حدود الله ۚ ومن يتعد حدود الله فقد ظلم نفسه ۚ لا تدري لعل الله يحدث بعد ذلك أمرا﴾"
     },
     {
      "ayat": [
-      2,
+      1
+     ],
+     "meaning": "الطلاق في وقته الذي شرعه الله، وإحصاء العدة، والتقوى",
+     "title": "كل حاجة في وقتها",
+     "verse": "﴿فطلقوهن لعدتهن وأحصوا العدة واتقوا الله ربكم﴾",
+     "text": "مازن سأل: يعني إيه طلاق يا جدو؟\nجدو قال: ساعات زوج وزوجة مايقدروش يكمّلوا سوا.\nربنا علّمهم يعملوا إيه، خطوة خطوة.\nالزوج مايطلّقش في أي وقت.\nيطلّق في الوقت اللي ربنا حدّده.\nوبعده فيه وقت انتظار اسمه العِدّة.\nولازم يعدّوا أيامها كويس.\nوفي كل ده يتقوا ربنا.",
+     "image": "img/k02.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) and Mazen's grandfather (white hair, white mustache, light blue shirt) stand in front of a simple wall calendar made only of blank squares, some marked with small green check marks; the boy touches one square, counting carefully, and the grandfather smiles approvingly. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "العِدّة: وقت انتظار ربنا حدّده بعد الطلاق."
+    },
+    {
+     "ayat": [
+      1
+     ],
+     "meaning": "تبقى المطلقة في بيتها مدة العدة، لا يخرجها ولا تخرج، إلا أن تأتي بفاحشة مبينة",
+     "title": "البيت بيتها",
+     "verse": "﴿لا تخرجوهن من بيوتهن ولا يخرجن إلا أن يأتين بفاحشة مبينة﴾",
+     "text": "في وقت الانتظار، الزوجة تفضل في بيتها.\nمحدش يطلّعها من البيت.\nوهي كمان ماتسيبش البيت.\nإلا لو عملت حاجة وحشة كبيرة وواضحة.\nمازن قال: يعني البيت يفضل بيتها؟\nجدو قال: أيوه، ده أمر ربنا.",
+     "image": "img/k03.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. A calm young Egyptian woman in a long modest dress sits peacefully on a sofa inside a cozy, warmly lit living room, at home and settled, with the apartment's front door closed behind her. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+    },
+    {
+     "ayat": [
+      1
+     ],
+     "meaning": "هذه حدود الله، ومن يتعداها فقد ظلم نفسه",
+     "title": "حدود ربنا",
+     "verse": "﴿وتلك حدود الله ومن يتعد حدود الله فقد ظلم نفسه﴾",
+     "text": "جدو قال: الأحكام دي اسمها حدود ربنا.\nكأنها سور بيحمي الجنينة.\nاللي يتعدّى حدود ربنا بيظلم نفسه.\nمازن قال: يعني الحدود دي لمصلحتنا إحنا؟\nجدو قال: يمكن نشوفها كده، ربنا أعلم بحكمته.",
+     "image": "img/k04.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) and Mazen's grandfather (white hair, white mustache, light blue shirt) stand at a low white fence around a small green garden full of flowers; the grandfather rests his hand on the fence and explains; the boy looks at the flowers safe inside the fence. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "حدود الله: أحكامه اللي ربنا حطّها، مانتعدّاهاش."
+    },
+    {
+     "ayat": [
+      1
+     ],
+     "meaning": "لعل الله يحدث بعد ذلك أمرا: الرجعة",
+     "title": "يمكن القلوب ترجع",
+     "verse": "﴿لا تدري لعل الله يحدث بعد ذلك أمرا﴾",
+     "text": "وفي آخر الآية كلمة حلوة.\nيمكن ربنا يغيّر الحال بعد كده.\nوالزوج والزوجة يرجعوا لبعض.\nمازن افتكر لما زعل من صاحبه كريم.\nكان قال: مش هكلّمه تاني خالص!\nوتاني يوم صلّحوا العربية اللعبة سوا وضحكوا.",
+     "image": "img/k05.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) and his friend Karim, another boy his age, sit together on the floor happily fixing a small red toy car, both smiling and laughing. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "question": "لما تزعل من حد بتحبه، تستنى شوية ولا تقرر على طول؟",
+     "action": "النهارده، لو زعلت، خد نفس عميق وعدّ لحد عشرة قبل ما تتكلم."
+    },
+    {
+     "ayat": [
+      2
+     ],
+     "meaning": "إذا قاربت العدة نهايتها: إمساك بمعروف أو فراق بمعروف",
+     "title": "بالحلو في الحالتين",
+     "verse": "﴿فإذا بلغن أجلهن فأمسكوهن بمعروف أو فارقوهن بمعروف﴾",
+     "text": "جدو كمّل القراية في الآية التانية.\nلما وقت الانتظار يقرّب يخلص، الزوج يختار.\nيا يرجّع زوجته بالمعروف.\nيا يسيبها بالمعروف.\nبالمعروف يعني بالذوق والاحترام.\nمن غير شتيمة ولا زعيق ولا إهانة.",
+     "image": "img/k06.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. An Egyptian man and woman in modest clothing stand facing each other at a respectful distance in a quiet room, both with calm, polite faces; the man holds his hand on his chest in a gesture of respect. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "بمعروف: بالذوق والاحترام.",
+     "full": "﴿فإذا بلغن أجلهن فأمسكوهن بمعروف أو فارقوهن بمعروف وأشهدوا ذوي عدل منكم وأقيموا الشهادة لله ۚ ذلكم يوعظ به من كان يؤمن بالله واليوم الآخر ۚ ومن يتق الله يجعل له مخرجا﴾"
+    },
+    {
+     "ayat": [
+      2
+     ],
+     "meaning": "الإشهاد بذوي عدل من المسلمين، وأداء الشهادة لله",
+     "title": "الشاهد الأمين",
+     "verse": "﴿وأشهدوا ذوي عدل منكم وأقيموا الشهادة لله﴾",
+     "text": "ويجيبوا اتنين أمناء من المسلمين يشهدوا.\nوالشاهد يقول الحق لوجه ربنا.\nمايكدبش ومايخبّيش حاجة.\nمازن قال: زي لما شفت مين كسر الشباك وقلت الحق؟\nجدو ضحك وقال: أيوه، كده بالظبط.",
+     "image": "img/k07.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. Exactly two trustworthy Egyptian men stand side by side, calm and honest, in modern everyday clothes (plain shirts and trousers), no headdress, no robe, no cloak; one rests his hand on his chest; the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) and Mazen's grandfather (white hair, white mustache, light blue shirt) look at them with respect. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "ذَوَي عدل: اتنين أمناء بيقولوا الحق."
+    },
+    {
+     "ayat": [
+      2
+     ],
+     "meaning": "هذه موعظة للمؤمن بالله واليوم الآخر، ومن يتق الله يجعل له مخرجا من كل كرب",
+     "title": "الباب اللي بيتفتح",
+     "verse": "﴿ذلكم يوعظ به من كان يؤمن بالله واليوم الآخر ومن يتق الله يجعل له مخرجا﴾",
+     "text": "جدو قال: الكلام ده نصيحة من ربنا.\nللي بيؤمن بالله ويوم القيامة.\nواللي يتقي ربنا، ربنا يجعل له مخرج.\nمخرج يعني باب ينجّيه من أي ضيقة.\nمازن قال: حتى لو الضيقة كبيرة؟\nجدو قال: من كل ضيقة، في الدنيا والآخرة.",
+     "image": "img/k08.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) stands in a softly lit hallway with plain walls, smiling with relief as he looks at a door that has just opened onto bright warm sunlight and a green garden; no shadows shaped like a person, no other figures. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "يتقي ربنا: يعمل اللي ربنا أمر بيه، ويبعد عن اللي نهى عنه.",
+     "question": "لو شفت حاجة حصلت، هتقول الحق حتى لو صاحبك زعل؟",
+     "action": "النهارده، قول الحق في كل حاجة، حتى الحاجات الصغيرة."
+    },
+    {
+     "ayat": [
       3
      ],
-     "title": "العصافير والرزق",
-     "verse": "﴿ومن يتق الله يجعل له مخرجا ويرزقه من حيث لا يحتسب﴾",
-     "word": "مخرج: باب نطلع منه من الحاجة الصعبة.",
-     "text": "ماما كانت قلقانة شوية على الفلوس.\nمازن سألها: إحنا هنعمل إيه؟\nماما ابتسمت وقالت: هنشتغل ونتعب، ونتوكل على ربنا.\nبصّوا من الشباك على العصافير.\nالعصافير بتطلع الصبح تدوّر على أكلها.\nوبترجع بالليل شبعانة.\nماما قالت: اللي بيخاف ربنا ويعمل الصح، ربنا بيفتحله باب.\nوساعات الرزق ييجي من مكان ماكناش مستنيينه.\nتاني يوم، تيتة بعتت أكل حلو للبيت كله.",
-     "question": "العصافير بتقعد في عشّها مستنية، ولا بتطلع تدوّر؟",
-     "action": "ساعد ماما في حاجة صغيرة النهارده، وقول: يا رب ارزقنا.",
-     "image": "img/p2.png",
-     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle morning light, modern Egyptian home, ordinary family, full expressive faces clearly visible, modest clothing, no text in the image, square format. A young Egyptian mother in a simple headscarf and her seven-year-old son stand by an open kitchen window at sunrise, smiling as small sparrows fly out over rooftops and palm trees; the boy points at the birds with wonder. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+     "meaning": "يرزقه من حيث لا يحتسب",
+     "title": "رزق من مكان مش متوقع",
+     "verse": "﴿ويرزقه من حيث لا يحتسب﴾",
+     "text": "ماما كانت قلقانة شوية على الفلوس.\nمازن سألها: إحنا هنعمل إيه؟\nماما قالت: هنشتغل ونتعب، ونتقي ربنا.\nواللي يتقي ربنا، ربنا يرزقه من مكان مش في باله.\nتاني يوم، تيتة بعتت أكل حلو للبيت كله.\nماما قالت: شفت يا مازن؟\nالرزق جه من مكان ماكناش مستنيينه.",
+     "image": "img/k09.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. At an apartment door, a smiling Egyptian grandmother hands a large covered basket of warm food and bread to Mazen's young mother (light cream long dress, beige hijab), while the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) peeks beside his mother with delighted surprise. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "من حيث لا يحتسب: من مكان مش في بالك.",
+     "full": "﴿ويرزقه من حيث لا يحتسب ۚ ومن يتوكل على الله فهو حسبه ۚ إن الله بالغ أمره ۚ قد جعل الله لكل شيء قدرا﴾"
     },
     {
      "ayat": [
-      4,
-      5
+      3
      ],
+     "meaning": "من يتوكل على الله فهو حسبه",
+     "title": "العصافير والتوكل",
+     "verse": "﴿ومن يتوكل على الله فهو حسبه﴾",
+     "text": "ماما ومازن بصّوا من الشباك على العصافير.\nالعصافير بتطلع الصبح تدوّر على أكلها.\nوبترجع بالليل شبعانة.\nماما قالت: إحنا بنشتغل، وقلبنا متوكل على ربنا.\nواللي يتوكل على ربنا، ربنا يكفيه.",
+     "image": "img/k10.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. Mazen's young mother (light cream long dress, beige hijab) and the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) stand by an open kitchen window at sunrise, smiling as small sparrows fly out over rooftops and palm trees; the boy points at the birds with wonder. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "حَسْبه: ربنا يكفيه."
+    },
+    {
+     "ayat": [
+      3
+     ],
+     "meaning": "الله منفذ أمره كما يشاء، وجعل لكل شيء مقدارا",
+     "title": "لكل حاجة قدر",
+     "verse": "﴿إن الله بالغ أمره قد جعل الله لكل شيء قدرا﴾",
+     "text": "جدو قال: ربنا بينفّذ أمره زي ما يشاء.\nوربنا جعل لكل حاجة قدر.\nقدر يعني مقدار محسوب.\nمازن وجدو وقفوا في الشباك وقت المغرب.\nالشمس بتطلع في معادها وتغيب في معادها.",
+     "image": "img/k11.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) and Mazen's grandfather (white hair, white mustache, light blue shirt) stand at a window watching the sun set calmly over the rooftops of a city, the sky glowing orange and pink. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "question": "العصافير بتقعد في عشّها مستنية، ولا بتطلع تدوّر؟",
+     "action": "ساعد ماما في حاجة صغيرة النهارده، وقول: يا رب ارزقنا."
+    },
+    {
+     "ayat": [
+      4
+     ],
+     "meaning": "عدة اليائسة والصغيرة ثلاثة أشهر، والحامل حتى تضع",
+     "title": "وقت الانتظار بالظبط",
+     "verse": "﴿واللائي يئسن من المحيض من نسائكم إن ارتبتم فعدتهن ثلاثة أشهر واللائي لم يحضن وأولات الأحمال أجلهن أن يضعن حملهن﴾",
+     "text": "جدو قال: الآية دي بتحدد وقت الانتظار بالظبط.\nالست الكبيرة في السن، وقت انتظارها تلات شهور.\nوفيه ستات تانيين ليهم نفس التلات شهور.\nواللي مستنية بيبي، وقتها يخلص لما البيبي يتولد.\nمازن قال: يعني ربنا ماساب الحكاية من غير حساب؟\nجدو قال: أيوه، يمكن علشان ماحدش يحتار.",
+     "image": "img/k12.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. The seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) sits at a plain table and counts three smooth round pebbles laid in a row with his finger, smiling, while Mazen's grandfather (white hair, white mustache, light blue shirt) sits beside him. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "full": "﴿واللائي يئسن من المحيض من نسائكم إن ارتبتم فعدتهن ثلاثة أشهر واللائي لم يحضن ۚ وأولات الأحمال أجلهن أن يضعن حملهن ۚ ومن يتق الله يجعل له من أمره يسرا﴾"
+    },
+    {
+     "ayat": [
+      4
+     ],
+     "meaning": "من يتق الله يجعل له من أمره يسرا",
      "title": "الواجب الصعب بقى سهل",
      "verse": "﴿ومن يتق الله يجعل له من أمره يسرا﴾",
-     "word": "يُسر: سهولة، الحاجة الصعبة تبقى سهلة.",
-     "text": "مازن عنده واجب حساب صعب.\nعيّط وقال: مش هعرف!\nبابا قعد جنبه وقال: نقسمه حتة حتة.\nكل حتة لوحدها طلعت سهلة.\nوبعدها بابا قال: ربنا بيّن الأحكام في القرآن للناس.\nماحدش يفضل محتار مش عارف يعمل إيه.\nواللي بيتقي ربنا، ربنا بيسهّل عليه.\nومازن افتكر إنه زعّق لأخته الصبح.\nراح قالها: آسف.\nبابا قال: لما نغلط ونرجع، ربنا بيمسح الغلطة.",
+     "text": "بالليل، مازن كان عنده واجب حساب صعب.\nعيّط وقال: مش هعرف!\nبابا قعد جنبه وقال: نقسمه حتة حتة.\nكل حتة لوحدها طلعت سهلة.\nبابا قال: واللي يتقي ربنا، ربنا يسهّل عليه أمره.",
+     "image": "img/k13.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. At night, Mazen's father (short dark hair, short beard, light blue shirt) sits at a wooden desk beside the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans), helping with a school notebook with blank pages; the boy's face turns from frustrated to a bright smile; a desk lamp gives warm evening light. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "يُسرا: سهولة، الصعب يبقى سهل.",
      "question": "لو حاجة صعبة عليك، تعرف تقسمها حتت صغيرة؟",
-     "action": "لو زعّلت حد النهارده، روح قوله: آسف.",
-     "image": "img/p3.png",
-     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle morning light, modern Egyptian home, ordinary family, full expressive faces clearly visible, modest clothing, no text in the image, square format. A kind Egyptian father in a casual shirt sits at a wooden desk beside his seven-year-old son, helping with a school notebook; the boy's face turns from frustrated to a bright smile as he understands; a lamp gives warm evening light. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+     "action": "النهارده، قبل ما تبدأ حاجة صعبة، قول: يا رب يسّر، وقسّمها حتت صغيرة."
+    },
+    {
+     "ayat": [
+      5
+     ],
+     "meaning": "ذلك حكم الله أنزله، ومن يتقه يكفر عنه سيئاته ويعظم له أجرا",
+     "title": "آسف يا يوسف",
+     "verse": "﴿ذلك أمر الله أنزله إليكم ومن يتق الله يكفر عنه سيئاته ويعظم له أجرا﴾",
+     "text": "جدو قال: الأحكام دي أمر ربنا.\nربنا نزّلها لنا علشان نمشي عليها.\nواللي يتقي ربنا، ربنا يمسح غلطاته.\nويكبّر له الأجر.\nمازن افتكر إنه زعّق ليوسف ابن خالته الصبح.\nقام على طول وقاله: آسف يا يوسف.\nيوسف ابتسم وقال: خلاص يا عم.\nجدو قال: لما نغلط ونرجع ونتقي ربنا، ربنا كريم.",
+     "image": "img/k14.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. In a cozy living room, the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) puts a hand on the shoulder of his cousin Youssef, another boy his age, apologizing with a sincere face; Youssef smiles back; a grandmother and Mazen's grandfather (white hair, white mustache, light blue shirt) watch from the sofa with warm smiles. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "يُكفّر عنه سيئاته: يمسح غلطاته.",
+     "question": "فيه حد زعّلته ومحتاج تقوله آسف؟",
+     "action": "النهارده، روح قول آسف لحد زعّلته.",
+     "full": "﴿ذلك أمر الله أنزله إليكم ۚ ومن يتق الله يكفر عنه سيئاته ويعظم له أجرا﴾"
     },
     {
      "ayat": [
       6
      ],
-     "title": "البيبي في الأمان",
-     "verse": "﴿وأتمروا بينكم بمعروف﴾",
-     "word": "بمعروف: بالذوق والكلام الحلو.",
-     "text": "سلمى أخت مازن لسه بيبي صغيرة.\nبابا وماما بيتكلموا عن حاجات سلمى.\nلبنها، وهدومها، وأوضتها.\nبيتكلموا بصوت هادي وكلام حلو.\nربنا علّم الكبار في الآية دي يتفقوا بالذوق.\nوعلّم الأب يتكفّل بأكل البيبي ورضاعته.\nيعني البيبي لازم يفضل في أمان.\nمازن جاب لسلمى بطانيتها الصفرا.\nسلمى ضحكت، والكل ضحك.",
+     "meaning": "السكنى من حيث سكنتم على قدر السعة، ولا مضارة لتضييق عليهن",
+     "title": "سكن من غير مضايقة",
+     "verse": "﴿أسكنوهن من حيث سكنتم من وجدكم ولا تضاروهن لتضيقوا عليهن﴾",
+     "text": "جدو قال: في وقت الانتظار، الزوج يسكّن زوجته.\nفي نفس المكان اللي هو ساكن فيه.\nعلى قد قدرته.\nومايضايقهاش علشان تزهق وتمشي.",
+     "image": "img/k15.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. A young Egyptian woman in a long modest dress sits peacefully in an armchair by a window in a simple, tidy, comfortable room, with a lamp and a cup of tea on a small table, looking calm and safe. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "مِن وُجدكم: على قد قدرتكم.",
+     "full": "﴿أسكنوهن من حيث سكنتم من وجدكم ولا تضاروهن لتضيقوا عليهن ۚ وإن كن أولات حمل فأنفقوا عليهن حتى يضعن حملهن ۚ فإن أرضعن لكم فآتوهن أجورهن ۖ وأتمروا بينكم بمعروف ۖ وإن تعاسرتم فسترضع له أخرى﴾"
+    },
+    {
+     "ayat": [
+      6
+     ],
+     "meaning": "نفقة الحامل حتى تضع، وأجر المرضعة بعد الفراق",
+     "title": "الصرف على الأم اللي مستنية بيبي",
+     "verse": "﴿وإن كن أولات حمل فأنفقوا عليهن حتى يضعن حملهن فإن أرضعن لكم فآتوهن أجورهن﴾",
+     "text": "ولو الزوجة مستنية بيبي، الزوج يصرف عليها.\nلحد ما البيبي يتولد.\nولو افترقوا والأم رضّعت البيبي، الأب يديها أجرها.\nمازن بص على سلمى أخته البيبي.\nوقال: يعني ربنا حافظ حق البيبي من قبل ما يتولد؟\nجدو قال: يمكن نقول كده، والله أعلم.",
+     "image": "img/k16.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. Mazen's father (short dark hair, short beard, light blue shirt) sets a bag of food and baby things beside a cradle where baby Salma, a tiny infant, lies; the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) gently holds the baby's tiny hand and looks at her with love. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+    },
+    {
+     "ayat": [
+      6
+     ],
+     "meaning": "يأتمرون بينهم بالمعروف، وإن تعاسروا استرضع لولده أخرى",
+     "title": "اتفقوا بالذوق",
+     "verse": "﴿وأتمروا بينكم بمعروف وإن تعاسرتم فسترضع له أخرى﴾",
+     "text": "ربنا علّم الكبار يتفقوا بينهم بالذوق.\nبكلام حلو ومن غير خناق.\nولو ماعرفوش يتفقوا، ست تانية ترضّع البيبي.\nكأنّ المهم إن البيبي يفضل في أمان.\nمازن جاب لسلمى بطانيتها الصفرا.\nسلمى ضحكت، والكل ضحك.",
+     "image": "img/k17.png",
+     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle light, simple uncluttered background with only the objects named, ordinary Egyptian family, full expressive faces clearly visible, modest clothing, no text, letters or numbers anywhere in the image, square format. Mazen's young mother (light cream long dress, beige hijab) holds smiling baby Salma, a tiny infant, while Mazen's father (short dark hair, short beard, light blue shirt) sits beside them talking gently; the seven-year-old boy Mazen (short dark hair, green t-shirt, blue jeans) proudly brings a soft yellow blanket for the baby; a cozy living room. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides.",
+     "word": "وأتمروا بينكم بمعروف: اتفقوا بالذوق.",
      "question": "إزاي تتكلم مع أخوك أو أختك لما تختلفوا؟",
-     "action": "اعمل حاجة حلوة لأصغر واحد في البيت النهارده.",
-     "image": "img/p4.png",
-     "image_prompt": "Warm children's picture-book illustration, soft watercolor and gouache, gentle morning light, modern Egyptian home, ordinary family, full expressive faces clearly visible, modest clothing, no text in the image, square format. A calm Egyptian mother in a headscarf holds a smiling baby girl while the father sits beside them talking gently; their seven-year-old son proudly brings a soft yellow blanket for the baby; everyone is smiling in a cozy living room. Every woman and girl wears a modest hijab that fully covers all of her hair, hairline, ears and neck, with no strand of hair visible at the forehead or sides."
+     "action": "اعمل حاجة حلوة لأصغر واحد في البيت النهارده."
     }
    ]
   },

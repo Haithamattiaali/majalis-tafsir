@@ -114,3 +114,4 @@ td,th{padding:6px 8px;border-bottom:1px solid var(--gold-soft);text-align:start;
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 [hidden]{display:none!important}
 .kids .kline{margin:.15em 0;line-height:2}
+.kfull{margin:26px 0 14px}.kfull span{display:block;text-align:center;color:var(--teal);font-weight:700;margin:0 0 6px}.kfull .ayah{font-size:1.45rem;border:2px solid var(--gold)}.ayah.kpart{font-size:1.15rem;background:var(--teal-soft)}

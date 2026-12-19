@@ -58,10 +58,10 @@
         `<figure class="voice ${t.speaker === "quran" ? "quran" : "reader"}">${t.speaker === "quran" ? rich(t.text) : paras(t.text)}${t.caption ? `<figcaption>${esc(t.caption)}</figcaption>` : ""}</figure>`).join("")).join("");
     },
     kids(L, id) {
-      return `<div class="kids">${(L.panels || []).map((p, i) => `<section class="panel" id="k${i + 1}">` +
+      return `<div class="kids">${(L.panels || []).map((p, i) => (p.full ? `<div class="kfull"><span>الآية كاملة</span><p class="ayah">${rich(p.full)}</p></div>` : "") + `<section class="panel" id="k${i + 1}">` +
         (p.image ? `<img src="data/${esc(id)}/${esc(p.image)}" alt="" loading="lazy">` : "") +
         (p.title ? `<h2>${esc(p.title)}</h2>` : "") +
-        `<p class="ayah">${rich(p.verse)}</p>` +
+        `<p class="ayah kpart">${rich(p.verse)}</p>` +
         (p.word ? `<span class="word">📖 ${esc(p.word)}</span>` : "") + String(p.text || "").split("\n").filter(l => l.trim()).map(l => `<p class="kline">${rich(l)}</p>`).join("") +
         (p.question ? `<p class="ask">💭 ${rich(p.question)}</p>` : "") +
         (p.action ? `<p class="do">🌱 ${rich(p.action)}</p>` : "") + `</section>`).join("")}</div>`;
