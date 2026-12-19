@@ -62,7 +62,7 @@ a{color:var(--teal);text-decoration:none}
   html{color:#000;font-size:12pt}article{padding:0}h2{break-after:avoid}figure,.panel,.ayah{break-inside:avoid}
   .print-layer{break-before:page}.print-layer:first-child{break-before:auto}a{color:inherit}}
 .scrim{position:fixed;inset:0;background:rgba(10,15,25,.25);z-index:8}
-.sheet{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(22rem,88vw);z-index:9;padding:calc(20px + env(safe-area-inset-top)) 18px 24px;
+.sheet{position:fixed;top:0;bottom:0;right:0;left:auto;width:min(22rem,88vw);z-index:9;padding:calc(20px + env(safe-area-inset-top)) 18px 24px;
   overflow:auto;border-radius:0 26px 26px 0}
 [dir=rtl] .sheet{border-radius:26px 0 0 26px}
 .sheet .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
@@ -115,3 +115,44 @@ td,th{padding:6px 8px;border-bottom:1px solid var(--gold-soft);text-align:start;
 [hidden]{display:none!important}
 .kids .kline{margin:.15em 0;line-height:2}
 .kfull{margin:26px 0 14px}.kfull span{display:block;text-align:center;color:var(--teal);font-weight:700;margin:0 0 6px}.kfull .ayah{font-size:1.45rem;border:2px solid var(--gold)}.ayah.kpart{font-size:1.15rem;background:var(--teal-soft)}
+
+/* index (الفهرس) */
+.ix-h{font-size:1.2rem;margin-top:0!important}
+.ix-q{width:100%;font:inherit;font-size:.9rem;padding:8px 14px;border-radius:14px;border:1px solid var(--gold-soft);background:var(--glass-strong);color:var(--ink);margin:0 0 10px;outline:none}
+.ix-q:focus{border-color:var(--gold)}
+.ix details{margin:0 0 6px}
+.ix summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:14px;transition:background .3s var(--ease)}
+.ix summary::-webkit-details-marker{display:none}
+.ix summary:hover{background:var(--gold-soft)}
+.ix summary::before{content:"◂";color:var(--gold);font-size:.8rem;transition:transform .3s var(--ease)}
+.ix details[open]>summary::before{transform:rotate(-90deg)}
+.ix .sura>summary{font-family:var(--serif);font-size:1.12rem;font-weight:700}
+.ix .sura>summary small{margin-inline-start:auto;color:var(--faint);font-family:var(--text);font-size:.72rem;font-weight:400}
+.ix .mj{margin-inline-start:14px;border-inline-start:2px solid var(--gold-soft)}
+.ix .mj>summary{font-size:.92rem;line-height:1.6}
+.ix .mj>summary a{color:var(--ink);flex:1}
+.ix .mj>summary span{color:var(--faint);font-size:.72rem;white-space:nowrap}
+.ix .mj.cur>summary{background:var(--teal-soft)}
+.ix .mj.cur>summary a{color:var(--teal);font-weight:600}
+.ix ul{list-style:none;margin:2px 0 6px;padding:0 0 0 0;padding-inline-start:26px}
+.ix li a{display:block;padding:3px 8px;border-radius:10px;font-size:.84rem;line-height:1.7;color:var(--muted)}
+.ix li a:hover{background:var(--gold-soft);color:var(--ink)}
+.ix mark{background:var(--gold-soft);color:inherit;border-radius:4px}
+.ix .none{color:var(--faint);font-size:.85rem;padding:6px 10px}
+@media screen and (min-width:1100px){
+  body{padding-right:calc(22rem + 40px)}
+  .sheet{display:block!important;top:12px;bottom:12px;right:12px;border-radius:26px!important;z-index:4}
+  .dock{right:calc(22rem + 40px)}
+  .scrim{display:none!important}
+  #menu{display:none}
+  .top{right:calc(22rem + 40px)}
+}
+.ix-sem{all:unset;cursor:pointer;display:block;font-size:.76rem;color:var(--muted);padding:2px 12px;margin:-4px 0 10px;border-radius:10px}
+.ix-sem.on{color:var(--teal);background:var(--teal-soft)}
+.ix-top{font-size:.78rem;color:var(--gold);margin:0 6px 6px}
+.ix .hit{display:block;position:relative;padding:10px 12px 10px 12px;padding-inline-start:40px;margin:0 0 8px;border-radius:16px;background:var(--glass-strong);color:var(--ink);line-height:1.6;transition:transform .3s var(--ease)}
+.ix .hit:hover{transform:translateX(-3px)}
+.ix .hit .rk{position:absolute;inset-inline-start:10px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--gold-soft);color:var(--gold);display:grid;place-items:center;font-size:.75rem}
+.ix .hit b{display:block;font-family:var(--serif);font-size:1rem}
+.ix .hit small{display:block;color:var(--faint);font-size:.72rem}
+.ix .hit em{display:block;font-style:normal;color:var(--muted);font-size:.8rem;margin-top:2px}
