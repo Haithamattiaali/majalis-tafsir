@@ -1,6 +1,6 @@
 (() => {
   const $ = s => document.querySelector(s);
-  const LAYERS = [["analysis", "التحليل المرئي"], ["majlis", "المجلس"], ["dialogue", "بيني وبين القرآن"], ["kids", "للطفل"], ["governance", "الحوكمة"]];
+  const LAYERS = [["analysis", "التحليل المرئي"], ["majlis", "المجلس"], ["dialogue", "بيني وبين القرآن"], ["kids", "لعمر"], ["governance", "الحوكمة"]];
   const VOICED = ["analysis", "majlis", "dialogue"];
   const TAGS = {quran: "قرآن", sunnah: "سنة وسلف", lugha: "لغة", tadabbur: "تدبّر", ilm: "علم"};
   const AR = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
